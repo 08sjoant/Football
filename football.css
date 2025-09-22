@@ -1,0 +1,141 @@
+/*
+  Den här klassen innehåller bilden på fortbollsplanen samt alla
+  div:ar som är spelare.
+*/
+.field-wrapper {
+  position: sticky;
+  top: 50px;
+  width: 1000px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sticky{
+    position: sticky;
+    top: 0px;
+}
+
+/*
+  Den här klassen sätter storleken på bilden av fotbollsplanen.
+*/
+.football-pitch {
+  width: 1000px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+/*
+  Den här klassen beskriver hur spelare ser ut, men positionerar dem inte.
+*/
+.player {
+  position: absolute;
+  width: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-family: Consolas, sans-serif;
+  background-image: url("ms/MSC_Mugshot_Wario.png");
+  background-size: 100%;
+  background-color: yellow;
+  color:rgba(0, 0, 0, 0);
+}
+
+.evil{
+    background-image: url("ms/120px-MSC_Mugshot_Petey_Piranha.png");
+    background-color: orange;
+}
+
+/* 
+  Skriv klasser för att placera ut spelarna nedan. 
+  Se exemplet som placerar ut målvakt och försvarare.
+
+.goalie {
+  top: 320px;
+  left: 10px;
+}
+
+.defender {
+  left: 149px;
+}
+
+.left-wing {
+  top: 100px;
+}
+
+.right-wing{
+    bottom: 100px;
+}
+
+.left{
+    top: 200px;
+}
+
+.right{
+    bottom: 200px;
+}
+
+.typmittenasså{
+    top: 320px;
+}
+
+.attacker{
+    left: 350px;
+}
+*/
+.namn{
+    font-size: 65%;
+}
+
+
+.goalie{
+    left: 4%;
+}
+.egoalie{
+    right: 4%;
+}
+
+.defender{
+    left: 14.9%;
+}
+.edefender{
+    right: 14.9%;
+}
+
+.attacker{
+    left: 30%;
+}
+.eattacker{
+    right: 30%;
+}
+
+.left-wing{
+    top: 12%;
+}
+
+.left{
+    top: 32%;
+}
+
+.typmittenasså{
+    top: 47%;
+}
+
+.right{
+    bottom: 32%;
+}
+
+.right-wing{
+    bottom: 12%;
+}
+
+.ball{
+    background-image: url('Fotboll_text.png');
+    background-size: 400%;
+    color: rgba(0, 0, 0, 0);
+    left: 48%;
+}
